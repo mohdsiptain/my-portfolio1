@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+   <html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>My Personal Blog
+        </title>
+        <style>
+             nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 30px 24px;
+                border-bottom: 1px solid rgb(202, 201, 201);
+                box-shadow:  0px 0.5px 0px 0px rgb(202, 201, 201);
+            }
+            ul {
+                display: flex;
+                align-items: center;
+                list-style-type: none;
+                gap: 30px;
+                margin: 0px;
+                padding: 0;
+            }
+            a{
+                color: lightslategrey;
+                text-decoration: none;
+                
+            }
+            body{
+                margin: 0;
+            }
+            .logo {
+               font-size: 30px;
+               font-weight: 600;
+               color: darkcyan;
+            }
+            section {
+                text-align: left;
+                max-width: 800px;
+                margin: 80px 0 0 100px;
+              
+            }
+            h1 {
+                font-size: 40px;
+                margin-bottom: 10px;
+                color: rgb(123, 59, 104);
+            }
+            section p {
+                color:  rgb(128, 128, 128);
+                font-size: 20px;
+            }
+            button {
+                padding:8px 18px;
+                border: none;
+                width: 100px;
+                background-color: darkcyan;
+                color: white;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 16px;
+            }
+            button:hover {
+                background-color: rgb(0, 110, 100);
+
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            .skills-container {
+               display: flex;
+               flex-wrap: wrap;
+               gap: 20px;
+            }
+
+            .skill-card {
+              border: 1px solid lightgray;
+              width: 150px;
+              padding: 20px;
+              text-align: center;
+              border-radius: 8px;
+            }
+            .skill-card:hover {
+              background-color: darkcyan;
+              color: white;
+              cursor: pointer;
+            }
+            .projects-container {
+              display: flex;
+              gap: 20px;
+              flex-wrap: wrap;
+            }
+
+            .project-card {
+             width: 300px;
+             border: 1px solid darkcyan;
+             border-radius: 8px;
+             padding: 20px;
+             transition: 0.3s;
+            }
+            .project-card:hover {
+             box-shadow: 0 4px 10px darkcyan;
+            }
+            .contact-form {
+             display: flex;
+             flex-direction: column;  
+             gap: 20px;
+             max-width: 500px;
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+             padding: 12px;
+             border: 1px solid lightgray;
+             border-radius: 5px;
+             font-size: 16px;   
+
+            }
+            .contact-form textarea {
+             height: 120px;
+            }
+            .menu-btn {
+          display: none;
+          width: 50px;
+          padding: 8px;
+          font-size: 24px;
+          background-color: darkcyan;
+          color: white;
+          border: none;
+          border-radius: 5px;
+        }
+
+            @media (max-width: 768px) {
+            nav {
+           flex-direction: column;
+           gap: 20px;
+           }
+
+           ul {
+           flex-direction: column;
+           gap: 15px;
+           }
+           ul.show {
+           display: flex;
+           }
+           section {
+            margin: 40px 20px;
+           }
+           h1 {
+            font-size: 32px;
+           }
+           .skills-container,
+           .projects-container {
+            justify-content: center;
+           }
+           .skill-card,
+           .project-card {
+            width: 100%;
+           }
+           .menu-btn {
+           display: block;
+           }
+           ul {
+           display: none;
+          }
+           
+
+        }
+           footer {
+           margin-top: 80px;
+           background-color: darkcyan;
+           color: white;
+           text-align: center;
+           padding: 20px;
+        }
+        
+
+
+
+        </style>
+    
+
+    </head>
+    <body>
+    
+        <nav>
+            <a href="#" class="logo">My Blog</a>
+
+            <button class="menu-btn" id="menu-btn">☰</button>
+            <ul id="nav-links">
+            
+                <li>
+                    <a href="#">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#">Blog</a>
+                </li>
+
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+
+                <li>    
+                    <a href="#contact">Contact</a>
+                </li>     
+            </ul>    
+    
+        </nav>
+        <section class="hero">
+            <h1>Hi, I'm Mohammad Siptain</h1>
+    
+            <p>BSc MPCS Student | Cybersecurity Learner | 
+             Web Development Beginner</p>
+
+             <a href="#about">
+             <button>About Me</button>
+             </a>
+
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+        
+            <p>
+            
+                I am a second-year BSc MPCS student at SRNK College. I am currently
+                learning Web Development and Cybersecurity. I enjoy building websites
+                and exploring new technologies to improve my technical skills.      
+            </p>
+            </section>
+            <section id="skills">
+                <h2>My Skills</h2>
+            
+                <div class="skills-container">
+            
+                    <div class="skill-card">HTML</div>
+            
+                    <div class="skill-card">CSS</div>
+            
+                    <div class="skill-card">JavaScript</div>
+            
+                    <div class="skill-card">Linux</div>
+            
+                    <div class="skill-card">C Programming</div>
+            
+                    <div class="skill-card">Cybersecurity</div>
+            
+                </div>  
+            </section>
+            <section id="projects">
+                <h2>My Projects</h2>
+            
+                <div class="projects-container">
+            
+                    <div class="project-card">
+                        <h3>Pricing Website</h3>
+            
+                        <p>
+                            A responsive pricing page built using HTML, CSS, and JavaScript.
+                        </p>
+                    </div>
+            
+                    <div class="project-card">
+                        <h3>Personal Blog</h3>
+            
+                        <p>
+                            A personal portfolio website to showcase my skills and projects.
+                        </p>
+                    </div>
+            
+                </div>
+             </section>
+
+             <section id="contact">
+                <h2>Contact Me</h2>
+            
+                <form class="contact-form" id="contact-form">
+            
+                    <input type="text" id="nameInput" placeholder="Your Name">
+            
+                    <input type="email" id="emailInput" placeholder="Your Email">
+                    
+                    <textarea id="messageInput" placeholder="Your Message"></textarea>
+            
+                    <button type="submit" id="sendBtn">Send Message</button>
+            
+                </form> 
+                    <p id="contact-message"></p>
+             </section>
+
+             <script>
+
+                        const form = document.getElementById("contact-form");
+                        const message = document.getElementById("contact-message");
+
+                        const nameInput = document.getElementById("nameInput");
+                        const emailInput = document.getElementById("emailInput");
+                        const messageInput = document.getElementById("messageInput");
+
+                        form.onsubmit = function(event) {
+
+                            event.preventDefault();
+
+                        
+                        if (nameInput.value === "" ||
+                        emailInput.value === "" ||
+                        messageInput.value === ""){
+
+                            message.textContent = "Please fill all fields";
+                            message.style.color = "red";
+                       }
+
+                       else {
+
+                        message.textContent = "Thank you for contacting me!";
+                        message.style.color = "green";
+
+                        nameInput.value = "";
+                        emailInput.value = "";
+                        messageInput.value = "";
+
+
+
+
+                       }
+                       
+                  }
+                       const menuBtn = document.getElementById("menu-btn");
+                       const navLinks = document.getElementById("nav-links");
+
+                       menuBtn.onclick = function () {
+                       navLinks.classList.toggle("show");
+                  }
+                       const navItems = document.querySelectorAll("#nav-links a");
+
+                       navItems.forEach(function (item) {
+
+                       item.onclick = function () {
+
+                       navLinks.classList.remove("show");
+
+                     }
+
+                    });
+                   
+
+
+                       
+
+             </script>
+
+             <footer><p>© 2026 Mohammad Siptain | Built with HTML, CSS & JavaScript</p>
+
+             </footer>
+    
+    </body>
+
+</html>
